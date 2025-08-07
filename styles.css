@@ -1,0 +1,538 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* Styling Header*/
+
+header{
+    position: fixed;
+    width: 100vw;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: whitesmoke;
+    height: 12vh;
+    z-index: 9999;
+}
+
+header h1{
+    padding-left: 3%;
+    color:rgb(255, 174, 0);
+}
+
+header button{
+    margin-right: 3%;
+    width: 5%;
+    height: 50%;
+    border-radius: 10px;
+    border: white;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+header button:hover{
+    transform: scale(1.1);
+    background-color: black;
+    color: white;
+}
+
+.search{
+    width: 80%;
+    height: 24px;
+    border-radius: 20px;
+    border: none;
+    padding: 5%;
+}
+
+/* Styling First Part*/
+
+.first-part{
+    height: 100vh;
+    background-color: rgb(255, 174, 0);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 30px;
+    padding-top: 3%;
+    flex-direction: row;
+}
+
+.info{
+    width: 40%;
+    height: 90%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 3%;
+}
+
+.big-image{
+    width: 80%;
+    height: 90%;
+    margin-right: 2em;
+    background-color: black;
+}
+
+h2{
+    padding-bottom: 10px;
+    font-size: 60px;
+    color: white;
+}
+
+h3{
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+.container{
+    margin-top: 10%;
+    width: 90%;
+    height: 25%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 20px;
+}
+
+.container p{
+    font-size: 3em;
+    margin-left: 20px;
+}
+
+hr{
+    padding-bottom: 20px;
+    border-bottom: none;
+    border-left: none;
+    border-right: none;
+    margin: 3px 5px 0 5px;
+}
+
+.container label{
+    margin-left: 20px;
+}
+
+.container input{
+    width: 50%;
+    padding: 7px;
+    margin-right: 0.4em;
+    border: none;
+    background-color: rgb(179, 186, 192);
+    border-radius: 20px;
+}
+
+.container button{
+    width: 20%;
+    padding: 5px;
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(255, 174, 0);
+    transition: transform 0.3s ease;
+}
+
+.container button:hover{
+    transform: scale(1.1);
+    background-color: black;
+    color: white
+}
+
+.burger{
+    width: 100%;
+    height: 100%;
+    transition: transform 0.3s ease;
+}
+
+.burger:hover{
+    transform: scale(1.05);
+}
+
+/* Styling Offers*/
+.offers{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    height: 500px;
+    align-items: center;
+}
+
+.offer-img img{
+    width: 300px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.name{
+    font-size: 25px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    font-family: monospace;
+}
+
+.time{
+    background-color: red;
+    font-size: 20px;
+    width: 60%;
+    height:30%;
+    text-align: center;
+    background-color: black;
+    border-radius: 15px;;
+    color: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/*Styling How it Works Part*/
+
+.function{
+    background-color: rgb(255, 222, 150);
+    height: 450px;
+}
+
+.steps{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.step{
+    width: 20%;
+    text-align: center;
+}
+
+.function h3{
+    margin-bottom: 1em;
+    font-size: 50px;
+    padding-top: 1em;
+    text-align: center;
+    color: rgb(163, 106, 0);
+}
+
+.steps img{
+    width: 50%;
+    height: 60%;
+}
+
+.step-name{
+    font-size: 23px;
+    font-family: Arial Black;
+}
+
+.step p:last-of-type{
+    text-align: left;
+    font-family: monospace;
+    font-size: 17px;
+}
+
+/*Popular Items*/
+.popular{
+    height: 550px;
+}
+
+.popular h3{
+    font-size: 50px;
+    text-align: center;
+    padding: 1em 0 1em 0;
+}
+
+.items{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 4em;
+    margin-left: 3em;
+    gap: 10px;
+}
+
+.item img{
+    width: 90%;
+    height: 80%;
+    border-radius: 20px;
+    object-fit: cover;
+}
+
+.item-name{
+    font-family: Arial Black;
+}
+
+.location{
+    font-family: 'Times New Roman', Times, serif;
+    color: rgb(158, 108, 0);
+    padding-bottom: 0.3em;
+}
+
+.price{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding-bottom: 0.3em;
+}
+
+.order-button{
+    margin-top: 1em;
+    border-radius: 20px;
+    border: none;
+    font-size: 17px;
+    background-color: orange;
+    width: 90%;
+    height: 15%;
+    transition: transform 0.3s ease;
+}
+
+.order-button:hover{
+    transform: scale(1.1);
+    background-color: black;
+    color: white;
+}
+
+/*Styling Deals*/
+.Deals{
+    display: flex;
+    flex-direction: column;
+    height: 1300px;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+.deal-1, .deal-2, .deal-3{
+    display: flex;
+    width: 70%;
+    height: 25%;
+    background-color: rgb(255, 255, 255);
+    overflow: hidden;
+    border-radius: 30px;
+    box-shadow: 5px 3px 3px 3px rgb(0,0,0,0.3);
+}
+
+.corr-img{
+    height: 100%;
+    width: 50%;
+}
+
+.deal{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.heading{
+    padding-top: 1.5em;
+    font-size: 40px;
+    padding-left: 0.3em;
+    font-family: Arial Black;
+}
+
+.info{
+    font-size: 20px;
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.deal-order-button{
+    margin-bottom: 30px;
+    width: 65%;
+    height: 25%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    letter-spacing: 5px;
+    background-color: rgb(105, 72, 0);
+    transition: all 0.3s ease;
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+
+.deal-order-button:hover{
+    color: rgb(0, 0, 0);
+}
+
+.ready{
+    background-color: yellowgreen;
+    height: 250px;
+    text-align: center;
+    padding-top: 5em;
+}
+
+.ready p{
+    font-size: 35px;
+    font-family: Arial Black;
+}
+
+.ready button{
+    margin-top: 2em;
+    height: 30px;
+    width: 17%;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(255, 174, 0);
+    transition: transform 0.3s ease;
+}
+
+.ready button:hover{
+    transform: scale(1.1);
+    background-color: black;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    height: 150px;
+    padding-top: 2em;
+    font-size: 17px;
+    background-color: black;
+    color: white;
+}
+
+footer p{
+    padding-bottom: 0.2em;
+}
+
+footer a{
+    text-decoration: none;
+    padding-right: 1em;
+    color: lightblue;
+    transition: all 0.3s ease;
+}
+
+footer a:hover{
+    color: lightslategray;
+}
+
+
+/*Mobile Design*/
+
+@media (max-width: 768px){
+    header{
+        flex-direction: column;
+        height: auto;
+        padding: 1em 0;
+        text-align: center;
+    }
+    header h1{
+        padding-left: 0;
+    }
+    header p, search, header button{
+        margin: 0.5em 0;
+        width: 90%;
+    }
+    header button{
+        height: atuo;
+        padding: 0.5em;
+    }
+
+    /*First Part Section*/
+    .first-part{
+        flex-direction: column-reverse;
+        height: auto;
+        padding-top: 7em;
+        gap: 2em;
+        align-items: center;
+    }
+
+    .info, .big-image{
+        width: 90%;
+        height: auto;
+    }
+
+    .info h2{
+        font-size: 2em;
+    }
+
+    .info h3{
+        font-size: 1.2em;
+    }
+
+    .container{
+        height: auto;
+        padding: 1em;
+    }
+
+    .container input, .container button{
+        width: 90%;
+        margin-top: 0.5em;
+    }
+
+    .burger{
+        width: 100%;
+        height: auto;
+    }
+    /*Offers Section*/
+    .offers{
+        flex-wrap: wrap;
+        gap: 1em;
+        height: auto;
+        padding: 2em 0 2em 0;
+    }
+
+    .offer-img{
+        width: 70%;
+    }
+
+    .offer-img img{
+        width: 100%;
+        height: auto;
+    }
+
+    .name, .time{
+        font-size: 0.9em;
+    }
+
+    /*Function Section*/
+    .function{
+        height: auto;
+    }
+    .steps{
+        flex-direction: column;
+        width: 90%;
+        padding-bottom: 2em;
+    }
+    .step{
+        width: 90%;
+    }
+
+    /*Popular items*/
+    .popular{
+        height: auto;
+    }
+
+    .items{
+        flex-direction: column;
+        gap: 3.5em;
+    }
+
+    /*Deals*/
+    .deal-1,.deal-2,.deal-3{
+        width: 90%;
+    }
+
+    .corr-img{
+        height: auto;
+        width: 100%;
+    }
+
+    .corr-img img{
+        width: 100%;
+        height: auto;
+    }
+
+    .heading{
+        font-size: 25px;
+        padding-bottom: 0.5em;
+    }
+    .info{
+        font-size: 20px;
+    }
+    .deal-order-button{
+        height: 15%;
+    }
+
+    /*Ready to order section*/
+    .ready button{
+        width: 40%;
+    }
+
+    /*Footer*/
+    footer{
+        font-size: 14px;
+    }
+}
